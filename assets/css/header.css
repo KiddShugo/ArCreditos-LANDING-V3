@@ -199,3 +199,15 @@ main section[tabindex="-1"]:focus { outline: none; }
 
 /* "reducir movimiento": el sistema base corta toda transición; acá se devuelve solo un fundido corto */
 .ar-calm .hdr__drop { transition: opacity .2s ease !important; clip-path: none !important; }
+
+/* botones flotantes de redes: acompañan el scroll en todas las páginas */
+.social-float { position: fixed; right: 18px; bottom: 18px; z-index: 60; display: flex; flex-direction: column; gap: 10px; }
+.social-float__btn { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; color: #fff; box-shadow: 0 6px 18px rgba(0,0,0,.22); transition: transform .2s ease, box-shadow .2s ease; }
+.social-float__btn svg { fill: currentColor; }
+.social-float__btn:hover { transform: translateY(-2px) scale(1.05); box-shadow: 0 10px 24px rgba(0,0,0,.28); }
+.social-float__btn:focus-visible { outline: 2px solid #111; outline-offset: 3px; }
+.social-float__btn--fb { background: #1877F2; }
+.social-float__btn--ig { background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%); }
+.social-float__btn--wa { background: #25D366; }
+@media (max-width: 640px) { .social-float { right: 12px; bottom: 12px; gap: 8px; } .social-float__btn { width: 46px; height: 46px; } }
+@media (prefers-reduced-motion: reduce) { .social-float__btn { transition: none; } .social-float__btn:hover { transform: none; } }
