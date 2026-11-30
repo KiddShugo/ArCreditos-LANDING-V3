@@ -64,6 +64,7 @@
     bodyEl.innerHTML = `
       <p class="vit__cat" style="--k:0">${esc(cat.nombre)}${mm ? `<span aria-hidden="true"> · </span>${esc(mm)}` : ''}</p>
       <h3 class="vit__name" style="--k:1">${esc(p.nombre)}</h3>
+      ${p.descripcion ? `<p class="vit__desc" style="--k:1">${esc(p.descripcion)}</p>` : ''}
       <dl class="vit__facts" style="--k:2">
         <div><dt>Plazo</dt><dd>${esc(textoPlazo(p))}</dd></div>
         <div><dt>${p.valor ? 'Valor informado' : 'Valor'}</dt><dd class="vit__value">${esc(textoValor(p))}</dd></div>

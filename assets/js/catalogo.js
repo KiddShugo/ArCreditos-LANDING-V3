@@ -378,9 +378,11 @@
       el('[data-pm-valor]').textContent = textoValor(p);
       el('[data-pm-valor-dt]').textContent = p.valor ? 'Valor informado' : 'Valor';
       el('[data-pm-plazo]').textContent = textoPlazo(p);
-      const ul = el('[data-pm-datos]');
-      ul.innerHTML = p.datos.map((d) => `<li>${esc(d)}</li>`).join('');
-      el('[data-pm-datos-wrap]').hidden = !p.datos.length;
+      el('[data-pm-desc]').textContent = p.descripcion || '';
+      el('[data-pm-desc]').hidden = !p.descripcion;
+      const carac = p.caracteristicas && p.caracteristicas.length ? p.caracteristicas : p.datos;
+      el('[data-pm-datos]').innerHTML = carac.map((d) => `<li>${esc(d)}</li>`).join('');
+      el('[data-pm-datos-wrap]').hidden = !carac.length;
       // anterior / siguiente dentro de la lista que se está viendo (la filtrada o la de destacados)
       const lista = ctx.lista();
       const i = lista.indexOf(p);
