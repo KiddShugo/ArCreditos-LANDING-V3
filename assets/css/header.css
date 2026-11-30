@@ -209,5 +209,26 @@ main section[tabindex="-1"]:focus { outline: none; }
 .social-float__btn--fb { background: #1877F2; }
 .social-float__btn--ig { background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%); }
 .social-float__btn--wa { background: #25D366; }
-@media (max-width: 640px) { .social-float { right: 12px; bottom: 12px; gap: 8px; } .social-float__btn { width: 46px; height: 46px; } }
+/* en computadora, si aparece el botón "Mi consulta" (abajo a la derecha), las redes suben */
+body:has(.fab:not([hidden])) .social-float { bottom: 94px; }
+/* en celular: más chicos, pegados al borde y por encima de la barra inferior (Mi consulta / WhatsApp) */
+@media (max-width: 639px) {
+  .social-float { right: 8px; bottom: calc(76px + env(safe-area-inset-bottom)); gap: 8px; }
+  .social-float__btn { width: 42px; height: 42px; box-shadow: 0 4px 12px rgba(0,0,0,.22); }
+  .social-float__btn svg { width: 21px; height: 21px; }
+}
+/* pantallas angostas: los botones pueden partir el texto en dos líneas en vez de desbordar la página */
+@media (max-width: 420px) {
+  .btn { white-space: normal; text-align: center; line-height: 1.25; max-width: 100%; }
+  .closing__cta .btn--xl.btn--wide { font-size: 15px; padding-inline: var(--s-3); }
+  .mbar .btn { white-space: nowrap; }
+}
+/* celulares chicos (320–380 px): que "Agregar" y "Mi consulta" entren enteros */
+@media (max-width: 380px) {
+  .pc__add { padding: 0 6px; gap: 4px; font-size: 12px; letter-spacing: .03em; }
+  .pc__add svg { display: none; }
+  .mbar .btn { padding: 0 6px; gap: 6px; font-size: 12px; letter-spacing: .04em; }
+  .social-float__btn { width: 40px; height: 40px; }
+  .social-float__btn svg { width: 20px; height: 20px; }
+}
 @media (prefers-reduced-motion: reduce) { .social-float__btn { transition: none; } .social-float__btn:hover { transform: none; } }
