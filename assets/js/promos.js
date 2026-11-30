@@ -37,7 +37,7 @@
   /* (botones comunes y no role="tab": assets/system.js toma todo role="tablist" y esconde los paneles) */
   tabs.innerHTML = lista.map((p, i) => `<li>
     <button type="button" class="vit__tab" id="vit-tab-${i}" aria-controls="vit-panel" data-i="${i}">
-      <span class="vit__thumb">${AR.ilustracion(p.ilustracion)}</span>
+      <span class="vit__thumb">${p.imagen ? `<img src="${esc(p.imagen)}" alt="" loading="lazy" decoding="async" width="64" height="48">` : AR.ilustracion(p.ilustracion)}</span>
       <span class="vit__tab-txt">
         <span class="vit__tab-name">${esc(p.nombre)}</span>
         <span class="vit__tab-val">${esc(textoValor(p))}<span aria-hidden="true"> · </span><span class="sr-only">, </span>${esc(textoPlazo(p))}</span>
