@@ -216,6 +216,8 @@ body:has(.fab:not([hidden])) .social-float { bottom: 94px; }
   .social-float { right: 8px; bottom: calc(76px + env(safe-area-inset-bottom)); gap: 8px; }
   .social-float__btn { width: 42px; height: 42px; box-shadow: 0 4px 12px rgba(0,0,0,.22); }
   .social-float__btn svg { width: 21px; height: 21px; }
+  body:has(.mbar.is-on) .social-float__btn--wa { display: none; }
+  html.has-dialog .social-float, html.menu-open .social-float { display: none; }
 }
 /* pantallas angostas: los botones pueden partir el texto en dos líneas en vez de desbordar la página */
 @media (max-width: 420px) {
