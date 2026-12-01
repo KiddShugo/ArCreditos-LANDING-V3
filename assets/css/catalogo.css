@@ -491,3 +491,10 @@ main > section.cpage-links { padding: var(--s-8) 0 var(--s-9); border-top: 1px s
   .cpage-links__list { grid-template-columns: minmax(0, 1fr); gap: 10px; }
   .cpage-links__list a:hover { transform: none; box-shadow: none; }
 }
+
+/* ---------------------------------------------------------------- fondo negro detrás de las fotos de producto
+   (las fotos tienen fondo transparente; sin "multiply", que sobre negro las apagaría) */
+.pc__media, .pm__media { background: #0b0b0b; color: #f5f4ef; }
+.pc__media img, .pm__media img { mix-blend-mode: normal; }
+.pc__media .pc__tag { color: var(--p-ink); }
+.pc--skel .pc__media { background: linear-gradient(100deg, #0b0b0b 40%, #1c1c1c 50%, #0b0b0b 60%) 0 0 / 300% 100%; }
