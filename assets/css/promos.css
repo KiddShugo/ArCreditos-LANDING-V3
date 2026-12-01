@@ -162,3 +162,10 @@ main > section.promos > .wrap { height: auto !important; display: block; }
   .promos__cats a { grid-template-columns: 60px minmax(0, 1fr) auto; gap: 12px; }
   .promos__cat-ilu { width: 60px; }
 }
+
+/* ---------------------------------------------------------------- fondo negro detrás de las fotos (igual que el catálogo) */
+.vit__media { background: #0b0b0b; color: #f5f4ef; }
+.vit__ilu img { mix-blend-mode: normal; }
+.vit__media .vit__tag { color: var(--p-ink); }
+.vit__big { -webkit-text-stroke-color: rgb(245 244 239 / .22); }
+.vit__thumb, .vit__tab[aria-current="true"] .vit__thumb { background: #0b0b0b; color: #f5f4ef; }
