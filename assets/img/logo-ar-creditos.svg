@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" role="img" aria-label="AR Créditos">
+  <defs>
+    <path id="arriba" d="M320,544 A224,224 0 1 1 320,96 A224,224 0 1 1 320,544"/>
+    <path id="abajo" d="M68,320 A252,252 0 0 0 572,320"/>
+  </defs>
+  <circle cx="320" cy="320" r="318" fill="#000"/>
+  <circle cx="320" cy="320" r="284" fill="none" stroke="#fff" stroke-width="11"/>
+  <circle cx="320" cy="320" r="194" fill="none" stroke="#fff" stroke-width="9"/>
+  <g fill="#fff" font-family="Arial, Helvetica, 'Liberation Sans', Roboto, sans-serif" font-weight="700">
+    <text font-size="40"><textPath href="#arriba" startOffset="50%" text-anchor="middle" textLength="930" lengthAdjust="spacing">SISTEMA FINANCIERO DE PAGO DIARIO</textPath></text>
+    <text font-size="40"><textPath href="#abajo" startOffset="50%" text-anchor="middle" textLength="330" lengthAdjust="spacing">AR CREDITOS</textPath></text>
+    <text x="320" y="382" font-size="172" text-anchor="middle" letter-spacing="-2">AR</text>
+    <path d="M0,-12 L3.5,-3.5 L12,0 L3.5,3.5 L0,12 L-3.5,3.5 L-12,0 L-3.5,-3.5Z" transform="translate(136,474)"/>
+    <path d="M0,-12 L3.5,-3.5 L12,0 L3.5,3.5 L0,12 L-3.5,3.5 L-12,0 L-3.5,-3.5Z" transform="translate(504,474)"/>
+  </g>
+</svg>

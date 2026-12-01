@@ -1,5 +1,6 @@
 /* AR Créditos · HEADER de dos niveles (assets/js/header.js)
-   Negro, como la barra original: arriba el sello y el nombre centrados, abajo la navegación.
+   Negro, como la barra original: arriba el sello a la izquierda, el nombre al centro y el contacto
+   con "Mi consulta" a la derecha; abajo la navegación.
    Al bajar, el primer nivel sube y queda la barra con el sello chico y "Mi consulta". */
 
 :root { --hdr-top: 76px; --hdr-nav: 52px; }
@@ -234,3 +235,25 @@ body:has(.fab:not([hidden])) .social-float { bottom: 94px; }
   .social-float__btn svg { width: 20px; height: 20px; }
 }
 @media (prefers-reduced-motion: reduce) { .social-float__btn { transition: none; } .social-float__btn:hover { transform: none; } }
+
+/* ---------------------------------------------------------------- sello a la izquierda, nombre al centro, contacto y consulta a la derecha */
+:root { --hdr-top: 176px; }
+@media (min-width: 900px) and (max-height: 820px) { :root { --hdr-top: 150px; } }
+@media (max-width: 899px) { :root { --nav: 96px; --hdr-top: 96px; } }
+.hdr__brand { justify-self: start; }
+.hdr__brand .brand-seal { width: 150px; height: 150px; }
+.hdr__name {
+  justify-self: center; white-space: nowrap;
+  font: 700 clamp(34px, 3.4vw, 48px)/1 var(--font-display); text-transform: uppercase; letter-spacing: .08em;
+}
+.hdr__side { justify-self: end; display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
+@media (min-width: 900px) and (max-height: 820px) {
+  .hdr__brand .brand-seal { width: 126px; height: 126px; }
+}
+@media (max-width: 899px) {
+  .hdr__topbar { grid-template-columns: 44px auto minmax(0, 1fr) 44px; }
+  .hdr__brand .brand-seal { width: 72px; height: 72px; }
+  .hdr__name { font-size: clamp(18px, 5.4vw, 26px); letter-spacing: .06em; }
+}
+/* el sello nuevo trae su propio aro blanco: sin borde extra */
+.hdr__brand .brand-seal { border: 0; }
